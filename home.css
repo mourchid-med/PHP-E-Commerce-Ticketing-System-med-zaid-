@@ -1,0 +1,249 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: black;
+}
+
+.titre{
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    text-decoration: underline;
+}
+
+header {
+  background-color: #1497e2;
+  height: 90px;
+  margin: 10px;
+}
+
+
+
+nav ul li{
+    list-style-type: none;
+    display: inline-block;
+    padding: 5px;
+}
+ul li a{
+    color: #fff;
+    letter-spacing: 0.1rem;
+}
+ul li a:hover{
+color: blue;
+}
+.menu li a{
+    text-decoration: none;
+}
+.headre .search{
+    float: right;
+}
+
+.header input{
+    padding: 6px;
+  
+    margin-left: 1580px;
+font-size: 17px;
+border: none;}
+
+.slider{
+    width: 1300px;
+    max-width: 100vw;
+    height: 700px;
+    margin: auto;
+    position: relative;
+    overflow: hidden;
+}
+.slider .list{
+    position: absolute;
+    width: max-content;
+    height: 100%;
+    left: 0;
+    top: 0;
+    display: flex;
+    transition: 1s;
+}
+.slider .list img{
+    width: 1300px;
+    max-width: 100vw;
+    height: 100%;
+    object-fit: cover;
+}
+.slider .buttons{
+    position: absolute;
+    top: 45%;
+    left: 5%;
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+}
+.slider .buttons button{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: #fff5;
+    color: #fff;
+    border: none;
+    font-family: monospace;
+    font-weight: bold;
+}
+.slider .dots{
+    position: absolute;
+    bottom: 10px;
+    left: 0;
+    color: #fff;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+.slider .dots li{
+    list-style: none;
+    width: 10px;
+    height: 10px;
+    background-color: #fff;
+    margin: 10px;
+    border-radius: 20px;
+    transition: 0.5s;
+}
+.slider .dots li.active{
+    width: 30px;
+}
+@media screen and (max-width: 768px){
+    .slider{
+        height: 400px;
+    }
+}
+
+/* Ajout d'un effet de focus pour l'accessibilité (lorsque l'élément est sélectionné via le clavier) */
+
+nav ul li {
+    margin: 0 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 1.2em;
+}
+
+main {
+    padding: 40px 20px;
+}
+
+.produits-section {
+    text-align: center;
+}
+
+.categories {
+    margin-bottom: 20px;
+}
+
+.categories button {
+    padding: 10px 20px;
+    background-color: #1497e2;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+.categories button:hover {
+    background-color: #0c28c4;
+}
+
+.produits-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+.produit {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 30%;
+    margin: 15px 0;
+    text-align: center;
+}
+
+.produit img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.produit h3 {
+    margin-top: 15px;
+}
+
+.produit .prix {
+    font-size: 1.5em;
+    color: black;
+    margin: 10px 0;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #1497e2;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #0c28c4;
+}
+
+.panier-section {
+    margin-top: 40px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 50%;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+
+footer {
+    background-color: #1497e2;
+    color: white;
+    padding: 10px 0;
+    text-align: center;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+}
+.cart{
+    display: flex;
+    background-color: black;
+    justify-content: space-between;
+    align-items:center;
+    padding: 7px 10px;
+    border-radius: 3px;
+    width: 80px;
+    margin-left: 1550px;
+}
+.cart p{
+    height: 22px;
+    width: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 22px;
+    background-color: white;
+    color: black;
+}

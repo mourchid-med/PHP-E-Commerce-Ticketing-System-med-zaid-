@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page de Contact</title>
+  <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+  <header>
+    <h1>Contactez-Nous</h1>
+    <p>Nous serons ravis de répondre à toutes vos questions.</p>
+  </header>
+
+  <section class="contact-info">
+    <h2>Coordonnées</h2>
+    <ul>
+      <li><strong>Adresse :</strong>Riad Assalam,Block "D",Mohammedia</li>
+      <li><strong>Téléphone :</strong> +212 07 07 07 48 75</li>
+      <li><strong>Email :</strong> Zd.oussama16@gmail.com</li>
+    </ul>
+  </section>
+
+  <section class="contact-form">
+    <h2>Envoyez-nous un message</h2>
+    <form id="contactForm">
+      <label for="name">Nom Complet :</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">Email :</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="subject">Objet :</label>
+      <input type="text" id="subject" name="subject" required>
+
+      <label for="message">Message :</label>
+      <textarea id="message" name="message" rows="5" required></textarea>
+
+      <button type="submit">Envoyer</button>
+    </form>
+    <p id="formMessage"></p>
+  </section>
+
+  <footer>
+    <p>Suivez-nous :</p>
+    <ul>
+      <li><a href="#">Facebook</a></li>
+      <li><a href="#">LinkedIn</a></li>
+      <li><a href="#">Twitter</a></li>
+      <li><a href="#">Instagram</a></li>
+    </ul>
+  </footer>
+
+  <script src="contact.js"></script>
+</body>
+</html>

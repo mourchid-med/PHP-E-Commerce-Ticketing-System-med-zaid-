@@ -1,0 +1,152 @@
+/* Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background-color: #f2f2f2;
+    color: #333;
+    font-size: 16px;
+    height: 100%;
+}
+
+/* Full height for the container */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    padding: 20px;
+    flex-direction: column;
+}
+
+/* Section contenant la photo et le bouton */
+.photo-bouton-section {
+    background: linear-gradient(145deg, #0099ff, #eaecec);
+    height: 100vh;  /* Take up full viewport height */
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+
+
+.photo-bouton-section:before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('https://via.placeholder.com/1200x800') no-repeat center center;
+    background-size: cover;
+    opacity: 0.2;
+    z-index: -1;
+    filter: blur(8px);
+    transition: all 0.5s ease;
+}
+
+.photo-bouton-section:hover:before {
+    opacity: 0.3;
+    filter: blur(12px);
+}
+
+/* Content styling */
+.content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    max-width: 1000px;
+    gap: 40px;
+    position: relative;
+    text-align: center;
+}
+
+/* Styling for the image */
+.photo-container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.photo-container img {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+    transition: all 0.4s ease;
+    transform-origin: center center;
+}
+
+/* Hover effect on the image */
+.photo-container img:hover {
+    transform: scale(1.1);
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+/* Styling for the button container */
+.button-container {
+    flex: 0.5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Styling for the button */
+.cta-button {
+    background: linear-gradient(145deg, #2980b9, #0548ad);
+    color: #fff;
+    padding: 20px 40px;
+    font-size: 22px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 10px 30px rgba(52, 152, 219, 0.3);
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: bold;
+    transform: translateY(0);
+}
+
+.cta-button:hover {
+    background: linear-gradient(145deg, #0548ad, #2980b9);
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(52, 152, 219, 0.4);
+}
+
+/* Button active state */
+.cta-button:active {
+    transform: translateY(2px);
+    box-shadow: 0 5px 15px rgba(52, 152, 219, 0.3);
+}
+
+/* Responsiveness */
+@media screen and (max-width: 768px) {
+    .content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .cta-button {
+        width: 100%;
+        padding: 18px;
+        font-size: 18px;
+    }
+
+    .photo-container {
+        margin-bottom: 20px;
+    }
+}
